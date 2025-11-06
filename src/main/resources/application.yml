@@ -1,0 +1,17 @@
+# === Server Configuration ===
+# This is the most important line. It tells Eureka to use its standard, non-conflicting port.
+server:
+  port: 8761
+
+# === Application Info ===
+spring:
+  application:
+    name: discovery-server
+
+# === Eureka Server Configuration ===
+# These lines tell the server that it is a standalone leader and should not
+# try to register with or fetch data from another server (itself).
+eureka:
+  client:
+    register-with-eureka: false
+    fetch-registry: false
